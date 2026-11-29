@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Deepak Kumar — seismic imaging, inversion and research software</title>
+  <desc id="desc">A dark banner with seismic traces, layered subsurface reflectors and research themes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061a22"/>
+      <stop offset="0.52" stop-color="#0b3035"/>
+      <stop offset="1" stop-color="#13283c"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#68d5c6" stop-opacity="0.10"/>
+      <stop offset="0.55" stop-color="#68d5c6" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#f2b86b" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#76e4d2"/>
+      <stop offset="1" stop-color="#f4bf72"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="280" rx="18"/>
+    </clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#b8dfdc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <path id="trace" d="M0 18 C15 23 -15 29 4 35 C20 41 -22 47 -5 53 C13 59 -12 65 3 71 C18 77 -20 83 -3 89 C12 95 -10 101 2 107 C14 113 -17 119 -2 125 C12 131 -11 137 1 143 C12 149 -12 155 0 161"/>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#frame)">
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+
+  <g transform="translate(28 20)" fill="none" stroke="#7be0d0" stroke-width="1.25" stroke-opacity="0.25">
+    <use href="#trace" transform="translate(0 0)"/>
+    <use href="#trace" transform="translate(26 0) scale(-0.82 1)"/>
+    <use href="#trace" transform="translate(52 0) scale(1.08 1)"/>
+    <use href="#trace" transform="translate(80 0) scale(-0.72 1)"/>
+    <use href="#trace" transform="translate(106 0) scale(0.92 1)"/>
+    <use href="#trace" transform="translate(132 0) scale(-1.12 1)"/>
+    <use href="#trace" transform="translate(160 0) scale(0.76 1)"/>
+    <use href="#trace" transform="translate(186 0) scale(-0.98 1)"/>
+  </g>
+
+  <circle cx="124" cy="112" r="76" fill="#46c8ba" opacity="0.07" filter="url(#softGlow)"/>
+  <path d="M0 205 C155 169 248 238 401 204 C554 170 676 238 826 197 C972 158 1080 192 1200 159 V280 H0Z" fill="#0f3f45" opacity="0.72"/>
+  <path d="M0 218 C153 181 270 249 418 216 C566 182 687 246 840 205 C983 167 1093 205 1200 174" fill="none" stroke="url(#horizon)" stroke-width="3"/>
+  <path d="M0 238 C149 203 268 264 421 235 C572 206 690 264 851 224 C1000 187 1104 224 1200 196" fill="none" stroke="#efb86d" stroke-opacity="0.32" stroke-width="2"/>
+  <path d="M0 258 C162 229 286 278 443 252 C596 227 711 280 872 244 C1015 212 1115 247 1200 222" fill="none" stroke="#e66e65" stroke-opacity="0.22" stroke-width="2"/>
+
+  <rect x="303" y="47" width="4" height="150" rx="2" fill="url(#accent)"/>
+  <text x="341" y="102" fill="#f4f7f6" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="700" letter-spacing="1.4">DEEPAK KUMAR</text>
+  <text x="341" y="137" fill="#b9d6d2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="500" letter-spacing="3.4">SEISMIC IMAGING · INVERSION · RESEARCH SOFTWARE</text>
+  <text x="341" y="174" fill="#76e4d2" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">PROCESSING  ·  TOMOGRAPHY  ·  FULL-WAVEFORM INVERSION  ·  PHYSICS-INFORMED ML  ·  HPC</text>
+  </g>
+</svg>
